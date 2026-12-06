@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Care Centre | Trusted Dentist Care in Indiranagar</title>
+  <meta name="description" content="Dental Care Centre — 4.9★ Dentist in Indiranagar. Real Google reviews, exact location pin, hours &amp; direct contact." />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Dental Care Centre","description":"Dental Care Centre — 4.9★ Dentist in Indiranagar. Real Google reviews, exact location pin, hours & direct contact.","telephone":"080 4116 1563","address":{"@type":"PostalAddress","streetAddress":"165, 9th Cross Rd, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038","addressLocality":"Indiranagar","postalCode":"560038","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.9,"reviewCount":84}}</script>
+  <style>
+    :root { --primary: #402721; --accent: #3A45A6; --surface: #F9F6F6; --ink: #0f172a; --muted: #475569; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--ink); background: #ffffff; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    
+  .preview-banner {
+    background: #0f172a; color: #f8fafc; font-size: 13px; padding: 10px 18px;
+    display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+    border-bottom: 1px solid rgba(255,255,255,0.12); font-family: system-ui, -apple-system, sans-serif;
+  }
+  .preview-pill { background: rgba(56,189,248,0.2); color: #7dd3fc; padding: 3px 10px; border-radius: 999px; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .claim-trigger-btn { background: #22c55e; color: #052e16; border: none; font-weight: 700; padding: 6px 14px; border-radius: 999px; font-size: 12px; cursor: pointer; }
+  .claim-trigger-btn:hover { filter: brightness(1.06); }
+  .dismiss-btn { background: transparent; border: none; color: #94a3b8; cursor: pointer; font-size: 18px; padding: 0 4px; }
+
+  .claim-modal-overlay {
+    position: fixed; inset: 0; background: rgba(2, 6, 23, 0.72); backdrop-filter: blur(4px);
+    z-index: 9999; align-items: center; justify-content: center; padding: 18px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .claim-modal-card {
+    background: #ffffff; color: #0f172a; width: min(560px, 100%); border-radius: 18px;
+    padding: 26px; box-shadow: 0 28px 65px rgba(0,0,0,0.35); max-height: 92vh; overflow-y: auto;
+  }
+  .claim-modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+  .claim-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: #0284c7; }
+  .claim-modal-head h3 { font-size: 1.35rem; margin: 4px 0 6px; color: #0f172a; }
+  .claim-modal-head p { font-size: 0.88rem; color: #475569; line-height: 1.5; }
+  .claim-close { background: #f1f5f9; border: none; width: 32px; height: 32px; border-radius: 50%; font-size: 18px; cursor: pointer; color: #334155; flex-shrink: 0; }
+  .claim-options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .claim-opt { display: flex; gap: 12px; align-items: flex-start; border: 2px solid #e2e8f0; border-radius: 12px; padding: 14px; cursor: pointer; }
+  .claim-opt.selected { border-color: #0284c7; background: #f0f9ff; }
+  .claim-opt input { margin-top: 4px; accent-color: #0284c7; }
+  .claim-opt-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+  .claim-opt-body p { font-size: 0.83rem; color: #475569; line-height: 1.45; }
+  .claim-tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+  .claim-tag.free { background: #dcfce7; color: #166534; }
+  .claim-tag.pro { background: #dbeafe; color: #1d4ed8; }
+  .claim-note-wrap { margin-bottom: 16px; }
+  .claim-note-wrap label { display: block; font-size: 0.8rem; font-weight: 600; color: #334155; margin-bottom: 6px; }
+  .claim-note-wrap textarea { width: 100%; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 12px; font-family: inherit; font-size: 0.88rem; resize: vertical; }
+  .claim-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .claim-btn-wa { flex: 1; background: #16a34a; color: #fff; border: none; padding: 12px 16px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 0.9rem; }
+  .claim-btn-email { flex: 1; background: #0f172a; color: #fff; border: none; padding: 12px 16px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 0.9rem; }
+  .claim-btn-call { background: #f1f5f9; color: #0f172a; padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+  .claim-unconfigured { width: 100%; background: #fef3c7; color: #92400e; padding: 12px 14px; border-radius: 10px; font-size: 0.84rem; line-height: 1.5; }
+
+  .photo-frame { position: relative; overflow: hidden; }
+  .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sample-photo-tag {
+    position: absolute; top: 10px; left: 10px; background: rgba(15, 23, 42, 0.78); color: #fef08a;
+    font-size: 11px; font-weight: 600; padding: 4px 9px; border-radius: 6px; backdrop-filter: blur(4px);
+    font-family: system-ui, sans-serif;
+  }
+  .attr-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .attr-chip { font-size: 0.8rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: rgba(15,23,42,0.06); }
+  .lg-badge { display: inline-block; font-size: 10px; font-weight: 700; background: #fef3c7; color: #92400e; padding: 2px 6px; border-radius: 4px; margin-left: 4px; }
+  .review-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .review-date { font-size: 0.78rem; opacity: 0.7; }
+  .service-price { font-weight: 700; color: var(--accent); font-size: 0.92rem; }
+  .wa-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 45; background: #25d366; color: #fff;
+    padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 0.88rem; text-decoration: none;
+    box-shadow: 0 10px 26px rgba(37, 211, 102, 0.36); font-family: system-ui, sans-serif;
+  }
+
+    .clinic-nav { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+    .clinic-nav-inner { display: flex; justify-content: space-between; align-items: center; height: 76px; gap: 16px; }
+    .brand-title { font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; color: var(--primary); }
+    .nav-links { display: flex; gap: 26px; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+    .btn-appt { background: var(--accent); color: #fff; padding: 11px 22px; border-radius: 10px; font-weight: 700; font-size: 0.88rem; }
+    .bento-hero { padding: 48px 0 64px; background: linear-gradient(180deg, var(--surface) 0%, #ffffff 100%); }
+    .bento-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: stretch; }
+    .bento-main { background: #fff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 44px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; box-shadow: 0 12px 32px rgba(15,23,42,0.04); }
+    .trust-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--surface); color: var(--primary); padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; width: fit-content; }
+    .bento-main h1 { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(2.1rem, 3.8vw, 3.1rem); line-height: 1.12; color: var(--primary); }
+    .bento-main p { color: var(--muted); font-size: 1.02rem; max-width: 560px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-solid { background: var(--primary); color: #fff; padding: 14px 26px; border-radius: 12px; font-weight: 700; }
+    .btn-outline { border: 1.5px solid #cbd5e1; color: var(--primary); padding: 13px 22px; border-radius: 12px; font-weight: 700; background: #fff; }
+    .bento-side { display: grid; grid-template-rows: 1.4fr auto; gap: 18px; }
+    .bento-photo { border-radius: 24px; min-height: 260px; box-shadow: 0 14px 36px rgba(15,23,42,0.1); }
+    .bento-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .metric-box { background: var(--primary); color: #fff; border-radius: 18px; padding: 20px; }
+    .metric-box.light { background: var(--surface); color: var(--primary); border: 1px solid #cbd5e1; }
+    .metric-box strong { display: block; font-size: 1.7rem; line-height: 1.1; }
+    .metric-box span { font-size: 0.78rem; opacity: 0.85; }
+    section.sec { padding: 72px 0; }
+    section.sec.tinted { background: var(--surface); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+    .sec-h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--primary); margin-bottom: 14px; }
+    .treatment-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 28px; }
+    .treatment-row { background: #fff; border: 1px solid #e2e8f0; border-left: 4px solid var(--accent); border-radius: 14px; padding: 22px 24px; }
+    .treatment-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+    .treatment-row h3 { font-size: 1.06rem; color: var(--primary); }
+    .treatment-row p { font-size: 0.9rem; color: var(--muted); }
+    .team-strip { margin-top: 36px; }
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 12px; }
+    .team-card { background: #fff; border: 1px solid #e2e8f0; padding: 16px; border-radius: 12px; }
+    .gallery-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+    .gallery-strip .photo-frame { height: 220px; border-radius: 16px; }
+    .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 28px; }
+    .review-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+    .review-stars { color: #f59e0b; letter-spacing: 2px; }
+    .review-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); border-top: 1px solid #f1f5f9; padding-top: 10px; margin-top: auto; }
+    .contact-split { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; margin-top: 24px; }
+    .clinic-card { background: var(--primary); color: #fff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
+    .hours-row { display: flex; justify-content: space-between; font-size: 0.86rem; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .map-box { border-radius: 20px; overflow: hidden; border: 1px solid #cbd5e1; min-height: 360px; }
+    .map-box iframe { width: 100%; height: 100%; min-height: 360px; border: 0; }
+    footer { background: #0f172a; color: #94a3b8; padding: 28px 0; font-size: 0.84rem; }
+    .foot-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 860px) { .nav-links { display: none; } .bento-grid, .treatment-list, .contact-split, .gallery-strip { grid-template-columns: 1fr; } .bento-main { padding: 28px; } }
+  </style>
+</head>
+<body>
+  
+  <div class="claim-modal-overlay" id="bookingModal" role="dialog" aria-modal="true" style="display:none;">
+    <div class="claim-modal-card">
+      <div class="claim-modal-head">
+        <div>
+          <span class="claim-kicker">Dentist</span>
+          <h3>Book an Appointment — Dental Care Centre</h3>
+          <p>Choose how you'd like to connect with our team in Indiranagar.</p>
+        </div>
+        <button type="button" class="claim-close" onclick="closeBookingModal()">×</button>
+      </div>
+      <div class="claim-actions" style="margin-bottom:14px;">
+        
+        <a class="claim-btn-call" style="flex:1;text-align:center;" href="tel:+918041161563">📞 Call 080 4116 1563</a>
+      </div>
+      <div class="claim-note-wrap">
+        <label>Or Request a Preferred Slot:</label>
+        <input id="bkName" type="text" placeholder="Your Name" style="width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px;" />
+        <select id="bkService" style="width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px;"><option value="Clinical Consultations">Clinical Consultations</option><option value="Preventive Care &amp; Checkups">Preventive Care &amp; Checkups</option><option value="Specialized Procedures">Specialized Procedures</option></select>
+        <input id="bkSlot" type="text" placeholder="Preferred Day & Time (e.g. Tomorrow 5 PM)" style="width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;" />
+      </div>
+      <div class="claim-actions">
+        <button type="button" class="claim-btn-email" onclick="submitBookingRequest()">Send Booking Request</button>
+      </div>
+      <div id="bkConfirmMsg" style="display:none;margin-top:10px;padding:10px;border-radius:8px;background:#dcfce7;color:#166534;font-size:0.84rem;font-weight:600;"></div>
+    </div>
+  </div>
+  <script>
+    function openBookingModal(ev) { if (ev) ev.preventDefault(); document.getElementById('bookingModal').style.display = 'flex'; }
+    function closeBookingModal() { document.getElementById('bookingModal').style.display = 'none'; }
+    function submitBookingRequest() {
+      var name = (document.getElementById('bkName').value || 'A visitor').trim();
+      var svc = document.getElementById('bkService').value || 'General Inquiry';
+      var slot = (document.getElementById('bkSlot').value || 'earliest available slot').trim();
+      var digits = "918041161563";
+      var msg = 'Hi ' + "Dental Care Centre" + ', my name is ' + name + '. I would like to book: ' + svc + ' (Preferred time: ' + slot + ').';
+      if (digits && digits.length >= 10) {
+        window.open('https://wa.me/' + digits + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      } else {
+        var box = document.getElementById('bkConfirmMsg');
+        box.textContent = 'Request prepared for ' + svc + ' (' + slot + '). Please call us to confirm immediately!';
+        box.style.display = 'block';
+      }
+    }
+    var bm = document.getElementById('bookingModal');
+    if (bm) bm.addEventListener('click', function(e) { if (e.target === this) closeBookingModal(); });
+  </script>
+  <header class="clinic-nav" data-component="navbar" data-label="Navigation Bar">
+    <div class="wrap clinic-nav-inner">
+      <a href="#" class="brand-title" data-component="navbar.brand" data-label="Navbar > Brand Name">Dental Care Centre</a>
+      <nav class="nav-links"><a href="#treatments">Treatments</a><a href="#about">Clinic</a><a href="#reviews">Patient Reviews</a><a href="#contact">Visit Us</a></nav>
+      <a class="btn-appt" data-component="navbar.cta" data-label="Navbar > Action Button" href="tel:+918041161563" >Book an Appointment</a>
+    </div>
+  </header>
+
+  <section class="bento-hero" data-component="hero" data-label="Hero Section">
+    <div class="wrap bento-grid">
+      <div class="bento-main">
+        <div>
+          <div class="trust-pill" data-component="hero.badge" data-label="Hero > Rating Badge">★ 4.9 Rated · 84 Google Reviews · Indiranagar</div>
+          <h1 style="margin-top:16px;" data-component="hero.headline" data-label="Hero > Headline">Dental Care Centre — 4.9★ Dentist in Indiranagar</h1>
+          <p style="margin-top:14px;" data-component="hero.subheadline" data-label="Hero > Subheadline">Rated 4.9★ across 84 Google reviews in Indiranagar (560038). Reach our team directly for timings, directions, and bookings.</p>
+          
+        </div>
+        <div class="cta-row" data-component="hero.cta" data-label="Hero > CTA Buttons">
+          <a class="btn-solid" href="tel:+918041161563"  >Book an Appointment</a>
+          <a class="btn-outline" href="tel:+918041161563">Call 080 4116 1563</a>
+        </div>
+      </div>
+      <div class="bento-side">
+        <div class="photo-frame bento-photo" data-component="hero.photo" data-label="Hero &gt; Showcase Photo">
+    <img src="assets/photo-2.webp" alt="Dental Care Centre" loading="lazy" />
+    
+  </div>
+        <div class="bento-metrics" data-component="hero.metrics" data-label="Hero > Authority Stats">
+          <div class="metric-box"><strong>4.9★</strong><span>Verified Google Rating</span></div>
+          <div class="metric-box light"><strong>84</strong><span>Patient Reviews in 560038</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tinted" id="treatments" data-component="services" data-label="Services & Treatments Section">
+    <div class="wrap">
+      <div class="eyebrow">Care &amp; Specialties</div>
+      <h2 class="sec-h2" data-component="services.heading" data-label="Services > Heading">Treatments Offered</h2>
+      <p style="color:var(--muted); max-width:640px;">Trusted Dentist Care in Indiranagar</p>
+      <div class="treatment-list" data-component="services.list" data-label="Services > Grid">
+        <div class="treatment-row" data-component="services.item-1" data-label="Services > Clinical Consultations">
+              <div class="treatment-head">
+                <h3>Clinical Consultations</h3>
+                
+              </div>
+              <p>Preview suggestion — replace with exact clinic treatments from the customer.</p>
+            </div><div class="treatment-row" data-component="services.item-2" data-label="Services > Preventive Care &amp; Checkups">
+              <div class="treatment-head">
+                <h3>Preventive Care &amp; Checkups</h3>
+                
+              </div>
+              <p>Preview suggestion — replace with verified clinic services.</p>
+            </div><div class="treatment-row" data-component="services.item-3" data-label="Services > Specialized Procedures">
+              <div class="treatment-head">
+                <h3>Specialized Procedures</h3>
+                
+              </div>
+              <p>Preview suggestion — update with confirmed procedures in Studio.</p>
+            </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="sec" id="about" data-component="about" data-label="About Section">
+    <div class="wrap">
+      <div class="eyebrow">About Our Practice</div>
+      <h2 class="sec-h2" data-component="about.heading" data-label="About > Heading">About Dental Care Centre</h2>
+      <div style="display:grid; gap:14px; max-width:780px; color:var(--muted);" data-component="about.story" data-label="About > Story Text">
+        <p>Dental Care Centre is a 4.9★ rated dentist in Indiranagar (560038), backed by 84 Google Maps reviews.</p><p>Located at 165, 9th Cross Rd, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, you can contact Dental Care Centre directly via phone or WhatsApp without any middlemen.</p>
+      </div>
+      <div class="gallery-strip" data-component="about.gallery" data-label="About > Photo Gallery"><div class="photo-frame " data-component="about.photo-1" data-label="About &gt; Photo 1">
+    <img src="assets/photo-1.webp" alt="Dental Care Centre view 1" loading="lazy" />
+    
+  </div><div class="photo-frame " data-component="about.photo-2" data-label="About &gt; Photo 2">
+    <img src="assets/photo-3.webp" alt="Dental Care Centre view 2" loading="lazy" />
+    
+  </div><div class="photo-frame " data-component="about.photo-3" data-label="About &gt; Photo 3">
+    <img src="assets/photo-4.webp" alt="Dental Care Centre view 3" loading="lazy" />
+    
+  </div></div>
+    </div>
+  </section>
+
+  <section class="sec tinted" id="reviews" data-component="reviews" data-label="Google Reviews Section">
+    <div class="wrap">
+      <div class="eyebrow">Verified Patient Feedback</div>
+      <h2 class="sec-h2" data-component="reviews.heading" data-label="Reviews > Heading">Real Experiences on Google Maps</h2>
+      <div class="reviews-grid"><article class="review-card" data-component="reviews.item-1" data-label="Reviews > Review 1">
+        <div class="review-top">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <span class="review-date">Verified Google Review</span>
+        </div>
+        <p class="review-text">“We have been visiting Dr. Prem and Dr. Gunmeet for the last 18 years or so, and they have always been exceptional. Both are highly skilled dentists who genuinely care about their patients and take the time to explain things clearly. …”</p>
+        <div class="review-meta">
+          <strong>bushan rao </strong>
+          <span>Google Maps</span>
+        </div>
+      </article><article class="review-card" data-component="reviews.item-2" data-label="Reviews > Review 2">
+        <div class="review-top">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <span class="review-date">Verified Google Review</span>
+        </div>
+        <p class="review-text">“We have been visiting Dr. Prem and Dr. Gunmeet for the last 18 years or so, and they have always been exceptional. Both are highly skilled dentists who genuinely care about their patients and take the time to explain things clearly. …”</p>
+        <div class="review-meta">
+          <strong>bushan rao </strong>
+          <span>Google Maps</span>
+        </div>
+      </article><article class="review-card" data-component="reviews.item-3" data-label="Reviews > Review 3">
+        <div class="review-top">
+          <div class="review-stars" aria-label="4 stars">★★★★</div>
+          <span class="review-date">Verified Google Review</span>
+        </div>
+        <p class="review-text">“This dental clinic is truly amazing for anyone seeking reliable treatment! The doctor is incredibly friendly and patiently answers all your questions. While the treatment might be a bit expensive, the quality and expertise are absolutely …”</p>
+        <div class="review-meta">
+          <strong>Anonymous </strong>
+          <span>Google Maps</span>
+        </div>
+      </article><article class="review-card" data-component="reviews.item-4" data-label="Reviews > Review 4">
+        <div class="review-top">
+          <div class="review-stars" aria-label="4 stars">★★★★</div>
+          <span class="review-date">Verified Google Review</span>
+        </div>
+        <p class="review-text">“This dental clinic is truly amazing for anyone seeking reliable treatment! The doctor is incredibly friendly and patiently answers all your questions. While the treatment might be a bit expensive, the quality and expertise are absolutely …”</p>
+        <div class="review-meta">
+          <strong>Anonymous </strong>
+          <span>Google Maps</span>
+        </div>
+      </article></div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" data-component="contact" data-label="Location & Contact Section">
+    <div class="wrap">
+      <div class="eyebrow">Location &amp; Appointments</div>
+      <h2 class="sec-h2">Visit Dental Care Centre</h2>
+      <div class="contact-split">
+        <div class="clinic-card" data-component="contact.info" data-label="Contact > Details & Hours">
+          <h3 style="font-family:'DM Serif Display',serif; font-size:1.6rem;">Clinic Information</h3>
+          <div><small style="opacity:0.7; text-transform:uppercase; font-size:11px;">Address</small><div>165, 9th Cross Rd, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038</div></div>
+          <div><small style="opacity:0.7; text-transform:uppercase; font-size:11px;">Phone</small><div><a href="tel:+918041161563">080 4116 1563</a></div></div>
+          <div data-component="contact.hours" data-label="Contact > Operating Hours"><small style="opacity:0.7; text-transform:uppercase; font-size:11px;">Hours</small><div style="margin-top:6px;"><div class="hours-row"><span>Monday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Tuesday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Wednesday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Thursday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Friday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Saturday</span><strong>11 AM–2 PM3–6 PM</strong></div><div class="hours-row"><span>Sunday</span><strong>Closed</strong></div></div></div>
+          <div class="cta-row" style="margin-top:auto;">
+            <a class="btn-appt" href="tel:+918041161563" >Call Clinic</a>
+            <a class="btn-outline" style="background:transparent; color:#fff; border-color:rgba(255,255,255,0.35);" href="https://www.google.com/maps/place/Dental+Care+Centre/@12.9809745,77.6391534,17z/data=!4m8!3m7!1s0x3bae16bb2bf033f9:0xdfefc910bf978f0b!8m2!3d12.9809745!4d77.6391534!9m1!1b1!16s%2Fg%2F11c2lytx3k?authuser=0&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Open Google Maps ↗</a>
+          </div>
+        </div>
+        <div class="map-box" data-component="contact.map" data-label="Contact > Google Maps Pin"><iframe src="https://maps.google.com/maps?q=Dental%20Care%20Centre%2C%20165%2C%209th%20Cross%20Rd%2C%20Binnamangala%2C%20Stage%201%2C%20Indiranagar%2C%20Bengaluru%2C%20Karnataka%20560038&amp;hl=en&amp;z=16&amp;iwloc=A&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dental Care Centre Location"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <footer data-component="footer" data-label="Footer"><div class="wrap foot-inner"><strong>Dental Care Centre · Indiranagar</strong><span>© 2026 Dental Care Centre. All rights reserved.</span></div></footer>
+  
+  <!-- STUDIO_BRIDGE -->
+<script id="studio-visual-bridge">
+(function () {
+  var mode = 'preview';
+  var hoveredEl = null;
+  var selectedEl = null;
+  var hoverTag = null;
+  var actionBar = null;
+  var editingInline = false;
+  var originalInlineHtml = '';
+  var pendingHideEl = null;
+
+  function ensureOverlayUI() {
+    if (!hoverTag) {
+      hoverTag = document.createElement('div');
+      hoverTag.setAttribute('data-studio-ui', '1');
+      hoverTag.style.cssText = 'position:fixed;z-index:99990;pointer-events:none;background:#0284c7;color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:4px 8px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.28);display:none;';
+      document.body.appendChild(hoverTag);
+    }
+    if (!actionBar) {
+      actionBar = document.createElement('div');
+      actionBar.setAttribute('data-studio-ui', '1');
+      actionBar.style.cssText = 'position:fixed;z-index:99995;background:#0f172a;color:#f8fafc;border:1px solid #38bdf8;border-radius:10px;padding:6px 9px;display:none;gap:6px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 26px rgba(0,0,0,0.45);font:600 12px system-ui,sans-serif;';
+      document.body.appendChild(actionBar);
+    }
+  }
+
+  function clearVisualState() {
+    if (hoveredEl) hoveredEl.style.outline = '';
+    if (selectedEl) {
+      selectedEl.style.outline = '';
+      selectedEl.style.opacity = '';
+      selectedEl.removeAttribute('contenteditable');
+    }
+    if (pendingHideEl) {
+      pendingHideEl.style.opacity = '';
+      pendingHideEl.style.outline = '';
+    }
+    hoveredEl = null;
+    selectedEl = null;
+    pendingHideEl = null;
+    editingInline = false;
+    originalInlineHtml = '';
+    if (hoverTag) hoverTag.style.display = 'none';
+    if (actionBar) actionBar.style.display = 'none';
+  }
+
+  function serializeCleanHtml() {
+    var clone = document.documentElement.cloneNode(true);
+    clone.querySelectorAll('[data-studio-ui]').forEach(function(n) { n.remove(); });
+    clone.querySelectorAll('[contenteditable]').forEach(function(n) { n.removeAttribute('contenteditable'); });
+    clone.querySelectorAll('[data-component]').forEach(function(n) {
+      if (n.style) {
+        n.style.outline = '';
+        n.style.outlineOffset = '';
+        n.style.opacity = '';
+      }
+    });
+    return '<!DOCTYPE html>\n' + clone.outerHTML;
+  }
+
+  function saveInlineChange(summary) {
+    var html = serializeCleanHtml();
+    window.parent.postMessage({ type: 'STUDIO_HTML_SAVED', html: html, summary: summary, scrollY: window.scrollY }, '*');
+  }
+
+  function findComponentEl(target) {
+    if (!target || !target.closest) return null;
+    if (target.closest('[data-studio-ui]')) return null;
+    return target.closest('[data-component]');
+  }
+
+  function showActionBar(el) {
+    ensureOverlayUI();
+    var rect = el.getBoundingClientRect();
+    var compId = el.getAttribute('data-component') || 'section';
+    var compLabel = el.getAttribute('data-label') || compId;
+    var isMap = compId.indexOf('map') !== -1;
+    var isPhoto = compId.indexOf('photo') !== -1 || compId.indexOf('gallery') !== -1;
+
+    actionBar.innerHTML = '';
+    var lbl = document.createElement('span');
+    lbl.textContent = '@' + compId + ' · ' + compLabel;
+    lbl.style.cssText = 'color:#7dd3fc;margin-right:4px;font-size:11px;';
+    actionBar.appendChild(lbl);
+
+    function makeBtn(text, bg, fn) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = text;
+      b.style.cssText = 'background:' + bg + ';color:#fff;border:none;border-radius:6px;padding:4px 9px;font:600 11px system-ui,sans-serif;cursor:pointer;';
+      b.onclick = function(ev) { ev.stopPropagation(); fn(); };
+      return b;
+    }
+
+    // Pending manual inline text edit -> explicit Apply / Cancel buttons right above section!
+    if (editingInline) {
+      actionBar.appendChild(makeBtn('✅ Apply Edit', '#16a34a', function() {
+        editingInline = false;
+        el.removeAttribute('contenteditable');
+        saveInlineChange('Inline edited @' + compId + ' (' + compLabel + ')');
+        showActionBar(el);
+      }));
+      actionBar.appendChild(makeBtn('✕ Cancel', '#475569', function() {
+        editingInline = false;
+        el.innerHTML = originalInlineHtml;
+        el.removeAttribute('contenteditable');
+        showActionBar(el);
+      }));
+    } else if (pendingHideEl === el) {
+      actionBar.appendChild(makeBtn('✅ Apply Hide', '#dc2626', function() {
+        el.remove();
+        clearVisualState();
+        saveInlineChange('Removed @' + compId + ' (' + compLabel + ')');
+      }));
+      actionBar.appendChild(makeBtn('✕ Cancel', '#475569', function() {
+        pendingHideEl = null;
+        el.style.opacity = '';
+        el.style.outline = '2.5px solid #0284c7';
+        showActionBar(el);
+      }));
+    } else {
+      actionBar.appendChild(makeBtn('💬 Ask AI', '#0284c7', function() {
+        window.parent.postMessage({ type: 'STUDIO_FOCUS_CHAT', componentId: compId }, '*');
+      }));
+
+      if (!isMap && !isPhoto) {
+        actionBar.appendChild(makeBtn('✏️ Edit Text', '#334155', function() {
+          editingInline = true;
+          originalInlineHtml = el.innerHTML;
+          el.setAttribute('contenteditable', 'true');
+          el.focus();
+          showActionBar(el);
+        }));
+      }
+
+      if (isMap || isPhoto) {
+        actionBar.appendChild(makeBtn(isMap ? '📍 Change Pin' : '📷 Swap Photo', '#0f766e', function() {
+          window.parent.postMessage({ type: 'STUDIO_OPEN_FACTS', focus: isMap ? 'map' : 'photos' }, '*');
+        }));
+      }
+
+      actionBar.appendChild(makeBtn('🙈 Hide', '#991b1b', function() {
+        pendingHideEl = el;
+        el.style.opacity = '0.35';
+        el.style.outline = '2.5px dashed #ef4444';
+        showActionBar(el);
+      }));
+    }
+
+    actionBar.style.display = 'flex';
+    var top = Math.max(8, rect.top - 44);
+    var left = Math.max(8, Math.min(window.innerWidth - 380, rect.left));
+    actionBar.style.top = top + 'px';
+    actionBar.style.left = left + 'px';
+  }
+
+  document.addEventListener('mousemove', function(e) {
+    if (mode !== 'edit' || editingInline) return;
+    var el = findComponentEl(e.target);
+    if (hoveredEl && hoveredEl !== selectedEl) {
+      hoveredEl.style.outline = '';
+    }
+    if (!el) {
+      hoveredEl = null;
+      if (hoverTag) hoverTag.style.display = 'none';
+      return;
+    }
+    hoveredEl = el;
+    if (el !== selectedEl) {
+      el.style.outline = '2px dashed #38bdf8';
+      el.style.outlineOffset = '2px';
+    }
+    ensureOverlayUI();
+    var rect = el.getBoundingClientRect();
+    hoverTag.textContent = '@' + el.getAttribute('data-component') + ' · ' + (el.getAttribute('data-label') || '');
+    hoverTag.style.display = 'block';
+    hoverTag.style.top = Math.max(6, rect.top - 24) + 'px';
+    hoverTag.style.left = Math.max(6, rect.left) + 'px';
+  }, true);
+
+  document.addEventListener('click', function(e) {
+    if (mode !== 'edit') return;
+    if (e.target && e.target.closest && e.target.closest('[data-studio-ui]')) return;
+    if (editingInline && selectedEl && selectedEl.contains(e.target)) return;
+
+    var el = findComponentEl(e.target);
+    if (!el) return;
+    e.preventDefault();
+    e.stopPropagation();
+
+    if (selectedEl && selectedEl !== el) {
+      selectedEl.style.outline = '';
+      selectedEl.removeAttribute('contenteditable');
+      editingInline = false;
+    }
+    selectedEl = el;
+    el.style.outline = '2.5px solid #0284c7';
+    el.style.outlineOffset = '2px';
+    showActionBar(el);
+
+    var compId = el.getAttribute('data-component');
+    var compLabel = el.getAttribute('data-label') || compId;
+    window.parent.postMessage({
+      type: 'STUDIO_COMPONENT_SELECTED',
+      component: {
+        id: compId,
+        label: compLabel,
+        tag: el.tagName.toLowerCase(),
+        textSnippet: (el.innerText || '').trim().slice(0, 220),
+        htmlSnippet: el.outerHTML.slice(0, 2200)
+      }
+    }, '*');
+  }, true);
+
+  window.addEventListener('message', function(event) {
+    var msg = event.data || {};
+    if (msg.type === 'STUDIO_SET_MODE') {
+      mode = msg.mode === 'edit' ? 'edit' : 'preview';
+      if (mode === 'preview') {
+        clearVisualState();
+      } else {
+        // Send component registry tree back to Studio
+        var tree = Array.from(document.querySelectorAll('[data-component]')).map(function(el) {
+          return { id: el.getAttribute('data-component'), label: el.getAttribute('data-label') || el.getAttribute('data-component') };
+        });
+        window.parent.postMessage({ type: 'STUDIO_COMPONENT_TREE', components: tree }, '*');
+      }
+    }
+    if (msg.type === 'STUDIO_CLEAR_SELECTION') {
+      clearVisualState();
+    }
+    if (msg.type === 'STUDIO_GET_SCROLL') {
+      window.parent.postMessage({ type: 'STUDIO_SCROLL_POS', scrollY: window.scrollY || 0 }, '*');
+    }
+    if (msg.type === 'STUDIO_RESTORE_SCROLL') {
+      if (msg.highlightComponentId) {
+        var target = document.querySelector('[data-component="' + msg.highlightComponentId + '"]');
+        if (target) {
+          target.scrollIntoView({ behavior: 'instant', block: 'center' });
+          target.style.transition = 'box-shadow 0.4s ease';
+          target.style.boxShadow = '0 0 0 4px rgba(56,189,248,0.65)';
+          setTimeout(function() { target.style.boxShadow = ''; }, 1600);
+          return;
+        }
+      }
+      if (typeof msg.scrollY === 'number' && msg.scrollY > 0) {
+        window.scrollTo(0, msg.scrollY);
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
